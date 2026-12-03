@@ -3,13 +3,8 @@ export default function Splash() {
     <section className="hero">
       <div className="hero__lead">
         <h1 className="hero__title">
-          <span className="hero__title-line">
-            <b className="hero__role">Product Designer</b>
-            <span className="hero__title"> crafting</span>
-          </span>
-          <span className="hero__title-line hero__title-line--accent">
-            <i>simple</i>, <i>accessible</i> digital services.
-          </span>
+          <strong className="hero__role">Product Designer</strong> crafting{" "}
+          <em>simple</em>, <em>accessible</em> digital services.
         </h1>
       </div>
       <p className="hero__mission">

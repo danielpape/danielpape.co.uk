@@ -2,13 +2,12 @@ export default function Navigation(props) {
   return (
     <header className="site-header">
       <div className="site-header__brand">
-        <h1 className="site-header__title">
+        <p className="site-header__title">
           <a href="/" className="site-header__home-link">
             <span className="site-header__name">Daniel Pape</span>
-            <br />
             Lead Product Designer
           </a>
-        </h1>
+        </p>
       </div>
       <div className="site-header__actions">
         <div className="site-header__links">
